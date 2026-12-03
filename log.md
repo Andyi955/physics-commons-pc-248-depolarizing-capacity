@@ -1,0 +1,19 @@
+# PC-248 Independent Verification Log
+
+- Verifier: `py -3.12 -I check.py` in isolated temp copy of `package/tests/verifier/`
+- Frozen record: `p = 2029161/10000000 = 0.2029161` (`L3` requires exact rational `p > 2029161/10000000` & `ic_lo > 0`)
+- Runtime thresholds: soft warn `>120s`, `problem.yaml` limit `180s`, Harbor `run_check.py` limit `480s`
+
+| UTC | Tag | Mode | p (exact) | p (float) | R | D/n | nnz | Bytes | Time(s) | Flag | Valid | MS | ImpRec | I_c enclosure | Best? | Source |
+|---|---|---|---|---:|---:|---:|---|---:|---:|---|---|---|---|---|---|---|
+| 2026-12-03T00:20:32Z | opt-combs-v1 | gaussian_limit | `507979/2500000` | 0.2031916000 | 2 | 108 | [33, 32] | 6592 | 188.938 | EXCEEDS_PROBLEM_YAML_180S(188.94s) | True | L3 | True | [1.820301219e-14, 1.82030122e-14] | YES (first_valid) | `opt_combs\best_witness.json` |
+| 2026-12-03T00:48:55Z | opt-combs-tierA-U60-D104 | gaussian_limit | `406037/2000000` | 0.2030185000 | 2 | 104 | [30, 30] | 6856 | 146.726 | TIER_A_OK(146.73s) | True | L3 | True | [2.594105324e-16, 2.594105423e-16] | Tier A (first_valid) | `opt_combs\tierA_U60_D104_witness.json` |
+| 2026-12-03T00:51:38Z | opt-combs-tierA-U59-D102 | gaussian_limit | `101473/500000` | 0.2029460000 | 2 | 102 | [30, 29] | 6780 | 137.019 | TIER_A_IDEAL(137.02s) | True | L3 | True | [4.812308982e-16, 4.812309073e-16] | none | `opt_combs\tierA_U59_D102_witness.json` |
+| 2026-12-03T00:54:07Z | opt-combs-tierA-U61-D106 | gaussian_limit | `81233/400000` | 0.2030825000 | 2 | 106 | [31, 30] | 6980 | 149.185 | TIER_A_OK(149.18s) | True | L3 | True | [1.505613062e-16, 1.505613167e-16] | Tier A (higher_p(0.20308250>0.20301850)) | `opt_combs\tierA_U61_D106_witness.json` |
+| 2026-12-03T00:56:40Z | opt-combs-tierA-U62-D105 | gaussian_limit | `203133/1000000` | 0.2031330000 | 2 | 105 | [31, 31] | 7119 | 152.223 | TIER_A_OK(152.22s) | True | L3 | True | [9.761583467e-17, 9.761584484e-17] | Tier A (higher_p(0.20313300>0.20308250)) | `opt_combs\tierA_U62_D105_witness.json` |
+| 2026-12-03T01:06:11Z | opt-combs-tierB-U81-D134 | gaussian_limit | `8163/40000` | 0.2040750000 | 2 | 134 | [41, 40] | 9241 | 440.291 | TIER_B_HARBOR(440.29s) | True | L3 | True | [7.185061248e-19, 7.185344873e-19] | Tier B (higher_p(0.20407500>0.20319160)), Tier C (higher_p(0.20407500>0.20319160)) | `opt_combs\tierB_U81_D134_witness.json` |
+| 2026-12-03T01:12:19Z | opt-combs-tierA-U63-D105 | gaussian_limit | `203163/1000000` | 0.2031630000 | 2 | 105 | [32, 31] | 7217 | 159.667 | TIER_A_OK(159.67s) | True | L3 | True | [2.48980859e-16, 2.489808692e-16] | Tier A (higher_p(0.20316300>0.20313300)) | `opt_combs\tierA_U63_D105_witness.json` |
+| 2026-12-03T01:15:06Z | opt-combs-tierA-U62-D108 | gaussian_limit | `203151/1000000` | 0.2031510000 | 2 | 108 | [31, 31] | 7103 | 165.961 | NEAR_180S_TIER_B(165.96s) | True | L3 | True | [1.435414507e-16, 1.43541462e-16] | none | `opt_combs\tierA_U62_D108_witness.json` |
+| 2026-12-03T01:17:35Z | opt-combs-tierA-U61-D102 | gaussian_limit | `81217/400000` | 0.2030425000 | 2 | 102 | [31, 30] | 6969 | 148.886 | TIER_A_OK(148.89s) | True | L3 | True | [4.213838292e-16, 4.213838385e-16] | none | `opt_combs\tierA_U61_D102_witness.json` |
+| 2026-12-03T01:25:19Z | opt-combs-tierB-U80-D139 | gaussian_limit | `102059/500000` | 0.2041180000 | 2 | 139 | [40, 40] | 9131 | 443.310 | TIER_B_HARBOR(443.31s) | True | L3 | True | [9.825361378e-20, 9.829081076e-20] | Tier B (higher_p(0.20411800>0.20407500)), Tier C (higher_p(0.20411800>0.20407500)) | `opt_combs\tierB_U80_D139_witness.json` |
+| 2026-12-03T02:26:15Z | theory-qit-flagship-p20515 | gaussian_limit | `4103/20000` | 0.2051500000 | 2 | 206 | [74, 74] | 14336 | 3049.948 | TIER_C_FLAGSHIP(3049.95s) | True | L3 | True | [1.581732996e-22, 5.511659471e-22] | Tier C (higher_p(0.20515000>0.20411800)) | `theory\flagship_witness.json` |

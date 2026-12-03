@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": 0.202946, "objective": 0.202946, "improves_record": true, "message": "Certified Q(p) > 0 at p=101473/500000 (0.202946, mode=gaussian_limit): I_c in [4.812308982e-16, 4.812309073e-16] bits > 0; strictly improves record (0.2029161)."}

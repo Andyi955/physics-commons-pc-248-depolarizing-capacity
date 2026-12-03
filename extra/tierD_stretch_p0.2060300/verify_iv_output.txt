@@ -1,0 +1,8 @@
+=== INDEPENDENT RIGOROUS INTERVAL VERIFIER (iv.dps=80, workers=8) ===
+  File: extra/tierD_stretch_p0.2060300/witness.json
+  p = 20603/100000 (0.2060300000), R=2, K_max=298, U=200, D_cut=315
+  Factored exact kernel build (399 diags, iv.dps=80): 34.77s | tr_B err=5.16e-78
+  Connected blocks: sigma_B=[106, 105, 105, 1], sigma_RB=[211, 211, 210, 1, 1]
+  [INDEP-80dps (SB=220,SV=200)] (100.21s): PASSED=True
+    I_c in [3.3986728285987e-29, 3.3986728285987e-29] bits  (width = 4.599e-52)
+  Total wall time: 136.11s
