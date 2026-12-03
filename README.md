@@ -35,7 +35,7 @@ Following the registered `problem.yaml` `timeout: 180` s contract (and Harbor `r
 
 ## Repository Layout
 
-- `submission/witness.json` — Primary CI-safe L3 witness (`p = 203133/1000000 = 0.2031330`, `7119 B`, SHA-256 `82628a6b053a7958476cf8dcda7eb23abd33ebf0b2ec0a7cb0cd9cb9f8a3ecb4`).
+- `submission/witness.json` — Primary CI-safe L3 witness (`p = 203133/1000000 = 0.2031330`, `6857 B` LF, SHA-256 `e99848b4c8b3d20a6fb097d12110b6fe808fc277d3c8ef2fdc57ca2f3d774ef4`; `114.44 s` uncontended / `152.22 s` under load).
 - `check_output.txt` — Verbatim output of `python3 -I check.py submission/` on `submission/witness.json`.
 - `extra/` — Verified archive of all 4 tiers (`tierA_U59_D102_p0.2029460/`, `tierA_U63_D105_p0.2031630/`, `tierB_harbor_p0.2041180/`, `tierC_flagship_p0.2051500/`, `tierD_stretch_p0.2060300/`), each with its exact `witness.json` and verbatim verifier output.
 - `log.md` — Complete independent verification log across all isolated `check.py` runs.
